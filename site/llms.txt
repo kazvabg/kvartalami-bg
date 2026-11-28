@@ -62,7 +62,8 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 ### Район Лозенец
 
 - Home: https://kvartalami.com/lozenets/
-- Recent headlines (64 items in the last 30 days):
+- Recent headlines (65 items in the last 30 days):
+- Аварийно спиране: Зона за спиране: в.з. Симеоново - Драгалевци - фСимеоновско шосе от №380 до №422 и ул. Зелен бор №3,5,
 - Авария: Част от Лозенец
 - Авария: Част от Лозенец
 - Авария: Част от Лозенец
@@ -72,8 +73,8 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 - Авария по тока: БЪРДО
 - Авария по тока: БЕЛИЦА, общ. Ихтиман
 - Авария: Част от Лозенец
-- Планово прекъсване на тока: кв. ХЛАДИЛНИКА, КРЪСТОВА ВАДА
 - Recent archive:
+- https://kvartalami.com/lozenets/archive/2026-11-28.html
 - https://kvartalami.com/lozenets/archive/2026-11-27.html
 - https://kvartalami.com/lozenets/archive/2026-11-26.html
 - https://kvartalami.com/lozenets/archive/2026-11-25.html
@@ -83,7 +84,6 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 - https://kvartalami.com/lozenets/archive/2026-11-17.html
 - https://kvartalami.com/lozenets/archive/2026-11-15.html
 - https://kvartalami.com/lozenets/archive/2026-11-14.html
-- https://kvartalami.com/lozenets/archive/2026-11-13.html
 
 ## Sitemap
 
