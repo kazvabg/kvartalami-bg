@@ -5,7 +5,18 @@
     <link>https://kvartalami.com/lozenets</link>
     <description>Хипер-локални новини за район Лозенец</description>
     <language>bg</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:47:02 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 22:21:35 GMT</lastBuildDate>
+    <item>
+      <title>Авария по тока: жк.ЛЮЛИН - I</title>
+      <link>https://ermzapad.bg/bg/za-klienta/prekusvania/#SOF26%7C30.11.2026%2000%3A14%7C%D0%B6%D0%BA.%D0%9B%D0%AE%D0%9B%D0%98%D0%9D%20-%20I</link>
+      <guid isPermaLink="false">4bef78568837</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Ремонти</category>
+      <description>Тип: аварийно прекъсване
+Населено място: жк.ЛЮЛИН - I
+Начало: 30.11.2026 00:14
+Очаквано възстановяване: 30.11.2026 02:15</description>
+    </item>
     <item>
       <title>Аварийно спиране: Зона за спиране: кв. Кръстова вада - ул. Гатьо Шишков</title>
       <link>https://www.sofiyskavoda.bg/water-stops#1439330</link>
@@ -28,6 +39,17 @@
 Населено място: кв. ГАРА ИСКЪР
 Начало: 29.11.2026 12:27
 Очаквано възстановяване: 29.11.2026 15:30</description>
+    </item>
+    <item>
+      <title>Авария по тока: жк.ОБЕЛЯ - II</title>
+      <link>https://ermzapad.bg/bg/za-klienta/prekusvania/#SOF22%7C29.11.2026%2023%3A34%7C%D0%B6%D0%BA.%D0%9E%D0%91%D0%95%D0%9B%D0%AF%20-%20II</link>
+      <guid isPermaLink="false">f3fb76d064e8</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Ремонти</category>
+      <description>Тип: аварийно прекъсване
+Населено място: жк.ОБЕЛЯ - II
+Начало: 29.11.2026 23:34
+Очаквано възстановяване: 30.11.2026 01:30</description>
     </item>
     <item>
       <title>Аварийно спиране: Зона за спиране: в.з. Симеоново - Драгалевци - фСимеоновско шосе от №380 до №422 и ул. Зелен бор №3,5,</title>
@@ -416,28 +438,6 @@
 Адреси: ул.Богатица №24
 Начало: 12.11.2026 г., 01:10:00 ч.
 Очаквано възстановяване: 14.11.2026 г., 01:10:00 ч.</description>
-    </item>
-    <item>
-      <title>Авария по тока: СТУДЕНТСКИ ГРАД</title>
-      <link>https://ermzapad.bg/bg/za-klienta/prekusvania/#SOF13%7C12.11.2026%2023%3A51%7C%D0%A1%D0%A2%D0%A3%D0%94%D0%95%D0%9D%D0%A2%D0%A1%D0%9A%D0%98%20%D0%93%D0%A0%D0%90%D0%94</link>
-      <guid isPermaLink="false">008d1fd7de82</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Ремонти</category>
-      <description>Тип: аварийно прекъсване
-Населено място: СТУДЕНТСКИ ГРАД
-Начало: 12.11.2026 23:51
-Очаквано възстановяване: 13.11.2026 00:30</description>
-    </item>
-    <item>
-      <title>Планово прекъсване на тока: кв. ХЛАДИЛНИКА</title>
-      <link>https://ermzapad.bg/bg/za-klienta/prekusvania/#SOF41%7C11.11.2026%2009%3A41%7C%D0%BA%D0%B2.%20%D0%A5%D0%9B%D0%90%D0%94%D0%98%D0%9B%D0%9D%D0%98%D0%9A%D0%90</link>
-      <guid isPermaLink="false">5df65beab8d7</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Ремонти</category>
-      <description>Тип: планово прекъсване
-Населено място: кв. ХЛАДИЛНИКА
-Начало: 11.11.2026 09:41
-Очаквано възстановяване: 11.11.2026 16:30</description>
     </item>
   </channel>
 </rss>
