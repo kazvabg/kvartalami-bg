@@ -36,7 +36,8 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 ### Район Оборище
 
 - Home: https://kvartalami.com/
-- Recent headlines (35 items in the last 30 days):
+- Recent headlines (36 items in the last 30 days):
+- Авария: Част от Център
 - Предстоящи временни затваряния ул. „Русалка“ и ул. „Кешан“
 - Учениците от район „Оборище“ събраха 2 337 килограма отпадъци от опаковки за рециклиране
 - Авария: Част от Оборище
@@ -46,8 +47,8 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 - Уведомление за предстоящи временни затваряния на ул. „Георги Бенковски“ и ул. „Васил Априлов“
 - Район „Оборище“ и Софийският университет стартират обучителната програма „Мама ONLINE“
 - Предстоящо временно затваряне на ул. „Св. св. Кирил и Методий“
-- Уведомление за временно затваряне на ул. „Марица“ № 15 на 25.11.2026 г.
 - Recent archive:
+- https://kvartalami.com/archive/2026-11-29.html
 - https://kvartalami.com/archive/2026-11-27.html
 - https://kvartalami.com/archive/2026-11-24.html
 - https://kvartalami.com/archive/2026-11-23.html
@@ -57,12 +58,13 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 - https://kvartalami.com/archive/2026-11-17.html
 - https://kvartalami.com/archive/2026-11-16.html
 - https://kvartalami.com/archive/2026-11-15.html
-- https://kvartalami.com/archive/2026-11-12.html
 
 ### Район Лозенец
 
 - Home: https://kvartalami.com/lozenets/
-- Recent headlines (65 items in the last 30 days):
+- Recent headlines (63 items in the last 30 days):
+- Аварийно спиране: Зона за спиране: кв. Кръстова вада - ул. Гатьо Шишков
+- Авария по тока: кв. ГАРА ИСКЪР
 - Аварийно спиране: Зона за спиране: в.з. Симеоново - Драгалевци - фСимеоновско шосе от №380 до №422 и ул. Зелен бор №3,5,
 - Авария: Част от Лозенец
 - Авария: Част от Лозенец
@@ -71,9 +73,8 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 - Авария по тока: кв. КРЪСТОВА ВАДА
 - Авария по тока: КРЪСТОВА ВАДА
 - Авария по тока: БЪРДО
-- Авария по тока: БЕЛИЦА, общ. Ихтиман
-- Авария: Част от Лозенец
 - Recent archive:
+- https://kvartalami.com/lozenets/archive/2026-11-29.html
 - https://kvartalami.com/lozenets/archive/2026-11-28.html
 - https://kvartalami.com/lozenets/archive/2026-11-27.html
 - https://kvartalami.com/lozenets/archive/2026-11-26.html
@@ -83,7 +84,6 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 - https://kvartalami.com/lozenets/archive/2026-11-18.html
 - https://kvartalami.com/lozenets/archive/2026-11-17.html
 - https://kvartalami.com/lozenets/archive/2026-11-15.html
-- https://kvartalami.com/lozenets/archive/2026-11-14.html
 
 ## Sitemap
 
