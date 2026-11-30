@@ -36,7 +36,7 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 ### Район Оборище
 
 - Home: https://kvartalami.com/
-- Recent headlines (36 items in the last 30 days):
+- Recent headlines (31 items in the last 30 days):
 - Авария: Част от Център
 - Предстоящи временни затваряния ул. „Русалка“ и ул. „Кешан“
 - Учениците от район „Оборище“ събраха 2 337 килограма отпадъци от опаковки за рециклиране
@@ -62,7 +62,7 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 ### Район Лозенец
 
 - Home: https://kvartalami.com/lozenets/
-- Recent headlines (65 items in the last 30 days):
+- Recent headlines (64 items in the last 30 days):
 - Авария по тока: жк.ЛЮЛИН - I
 - Аварийно спиране: Зона за спиране: кв. Кръстова вада - ул. Гатьо Шишков
 - Авария по тока: кв. ГАРА ИСКЪР
