@@ -1,0 +1,29 @@
+[
+  {
+    "title": "Авария по тока: кв. ОРЛАНДОВЦИ",
+    "url": "https://ermzapad.bg/bg/za-klienta/prekusvania/#SOF35%7C01.12.2026%2008%3A06%7C%D0%BA%D0%B2.%20%D0%9E%D0%A0%D0%9B%D0%90%D0%9D%D0%94%D0%9E%D0%92%D0%A6%D0%98",
+    "content": "Тип: аварийно прекъсване\nНаселено място: кв. ОРЛАНДОВЦИ\nНачало: 01.12.2026 08:06\nОчаквано възстановяване: 01.12.2026 10:00",
+    "category": "repairs",
+    "date": "2026-12-01",
+    "source": "erm-zapad",
+    "districts": [
+      "oborishte"
+    ],
+    "id": "ca283ffb5ad8",
+    "district": "oborishte",
+    "sourceName": "ЕРМ Запад",
+    "fetchedAt": "2026-12-01T06:16:49.149Z"
+  },
+  {
+    "title": "ПОКАНА за енергиен одит",
+    "url": "https://lozenets.sofia.bg/%d0%bf%d0%be%d0%ba%d0%b0%d0%bd%d0%b0-%d0%b7%d0%b0-%d0%b5%d0%bd%d0%b5%d1%80%d0%b3%d0%b8%d0%b5%d0%bd-%d0%be%d0%b4%d0%b8%d1%82/",
+    "content": "ПОКАНА за енергиен одит",
+    "category": "government",
+    "date": "2026-11-30",
+    "source": "rayon-lozenets",
+    "id": "1c339dafd96b",
+    "district": "lozenets",
+    "sourceName": "Район Лозенец",
+    "fetchedAt": "2026-12-01T06:16:49.150Z"
+  }
+]

@@ -36,7 +36,8 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 ### Район Оборище
 
 - Home: https://kvartalami.com/
-- Recent headlines (31 items in the last 30 days):
+- Recent headlines (32 items in the last 30 days):
+- Авария по тока: кв. ОРЛАНДОВЦИ
 - Авария: Част от Център
 - Предстоящи временни затваряния ул. „Русалка“ и ул. „Кешан“
 - Учениците от район „Оборище“ събраха 2 337 килограма отпадъци от опаковки за рециклиране
@@ -46,8 +47,8 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 - Авария по тока: кв. ОРЛАНДОВЦИ
 - Уведомление за предстоящи временни затваряния на ул. „Георги Бенковски“ и ул. „Васил Априлов“
 - Район „Оборище“ и Софийският университет стартират обучителната програма „Мама ONLINE“
-- Предстоящо временно затваряне на ул. „Св. св. Кирил и Методий“
 - Recent archive:
+- https://kvartalami.com/archive/2026-12-01.html
 - https://kvartalami.com/archive/2026-11-29.html
 - https://kvartalami.com/archive/2026-11-27.html
 - https://kvartalami.com/archive/2026-11-24.html
@@ -57,13 +58,13 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 - https://kvartalami.com/archive/2026-11-18.html
 - https://kvartalami.com/archive/2026-11-17.html
 - https://kvartalami.com/archive/2026-11-16.html
-- https://kvartalami.com/archive/2026-11-15.html
 
 ### Район Лозенец
 
 - Home: https://kvartalami.com/lozenets/
-- Recent headlines (64 items in the last 30 days):
+- Recent headlines (65 items in the last 30 days):
 - Авария по тока: жк.ЛЮЛИН - I
+- ПОКАНА за енергиен одит
 - Аварийно спиране: Зона за спиране: кв. Кръстова вада - ул. Гатьо Шишков
 - Авария по тока: кв. ГАРА ИСКЪР
 - Авария по тока: жк.ОБЕЛЯ - II
@@ -72,7 +73,6 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 - Авария: Част от Лозенец
 - Авария: Част от Лозенец
 - Район „Лозенец“ изпълнява дейности по споразумение с Българската банка за развитие за енергийното обновяване на…
-- Авария по тока: кв. КРЪСТОВА ВАДА
 - Recent archive:
 - https://kvartalami.com/lozenets/archive/2026-11-30.html
 - https://kvartalami.com/lozenets/archive/2026-11-29.html

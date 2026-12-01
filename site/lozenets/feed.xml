@@ -5,7 +5,7 @@
     <link>https://kvartalami.com/lozenets</link>
     <description>Хипер-локални новини за район Лозенец</description>
     <language>bg</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:42:53 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:16:52 GMT</lastBuildDate>
     <item>
       <title>Авария по тока: жк.ЛЮЛИН - I</title>
       <link>https://ermzapad.bg/bg/za-klienta/prekusvania/#SOF26%7C30.11.2026%2000%3A14%7C%D0%B6%D0%BA.%D0%9B%D0%AE%D0%9B%D0%98%D0%9D%20-%20I</link>
@@ -16,6 +16,14 @@
 Населено място: жк.ЛЮЛИН - I
 Начало: 30.11.2026 00:14
 Очаквано възстановяване: 30.11.2026 02:15</description>
+    </item>
+    <item>
+      <title>ПОКАНА за енергиен одит</title>
+      <link>https://lozenets.sofia.bg/%d0%bf%d0%be%d0%ba%d0%b0%d0%bd%d0%b0-%d0%b7%d0%b0-%d0%b5%d0%bd%d0%b5%d1%80%d0%b3%d0%b8%d0%b5%d0%bd-%d0%be%d0%b4%d0%b8%d1%82/</link>
+      <guid isPermaLink="false">1c339dafd96b</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Местна власт</category>
+      <description>ПОКАНА за енергиен одит</description>
     </item>
     <item>
       <title>Аварийно спиране: Зона за спиране: кв. Кръстова вада - ул. Гатьо Шишков</title>
@@ -427,17 +435,6 @@
 Адреси: Ул. &quot;Любата&quot; № 15, 17, 19, 21; ул. &quot;Вискяр планина&quot; № 8, 12, 14.
 Начало: 13.11.2026 г., 14:15:00 ч.
 Очаквано възстановяване: 15.11.2026 г., 14:15:00 ч.</description>
-    </item>
-    <item>
-      <title>Авария: Част от Лозенец</title>
-      <link>https://toplo.bg/accidents-and-maintenance#%D0%A7%D0%B0%D1%81%D1%82%20%D0%BE%D1%82%20%D0%9B%D0%BE%D0%B7%D0%B5%D0%BD%D0%B5%D1%86%7C%D1%83%D0%BB.%D0%91%D0%BE%D0%B3%D0%B0%D1%82%D0%B8%D1%86%D0%B0%20%E2%84%9624</link>
-      <guid isPermaLink="false">e02538da5064</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Ремонти</category>
-      <description>Район: Част от Лозенец
-Адреси: ул.Богатица №24
-Начало: 12.11.2026 г., 01:10:00 ч.
-Очаквано възстановяване: 14.11.2026 г., 01:10:00 ч.</description>
     </item>
   </channel>
 </rss>
