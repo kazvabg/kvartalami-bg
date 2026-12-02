@@ -36,7 +36,7 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 ### Район Оборище
 
 - Home: https://kvartalami.com/
-- Recent headlines (32 items in the last 30 days):
+- Recent headlines (31 items in the last 30 days):
 - Авария по тока: кв. ОРЛАНДОВЦИ
 - Авария: Част от Център
 - Предстоящи временни затваряния ул. „Русалка“ и ул. „Кешан“
