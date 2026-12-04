@@ -5,7 +5,19 @@
     <link>https://kvartalami.com</link>
     <description>Хипер-локални новини за район Оборище</description>
     <language>bg</language>
-    <lastBuildDate>Thu, 03 Dec 2026 12:08:58 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 08:47:45 GMT</lastBuildDate>
+    <item>
+      <title>Аварийно спиране: Зона на спиране-кв.Център Ул. Шипка от ул. Васил Априлов до ул. Проф. Асен Златаров.</title>
+      <link>https://www.sofiyskavoda.bg/water-stops#1440914</link>
+      <guid isPermaLink="false">aa4e1a029461</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Ремонти</category>
+      <description>Местоположение: Зона на спиране-кв.Център Ул. Шипка от ул. Васил Априлов до ул. Проф. Асен Златаров.
+Тип: Аварийно спиране
+Описание: Ремонт на уличен водопровод
+Начало: 4.12.2026 г., 09:45 ч.
+Край:…</description>
+    </item>
     <item>
       <title>Авария по тока: кв. ОРЛАНДОВЦИ</title>
       <link>https://ermzapad.bg/bg/za-klienta/prekusvania/#SOF35%7C01.12.2026%2008%3A06%7C%D0%BA%D0%B2.%20%D0%9E%D0%A0%D0%9B%D0%90%D0%9D%D0%94%D0%9E%D0%92%D0%A6%D0%98</link>
@@ -253,17 +265,6 @@
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
       <category>Местна власт</category>
       <description>Има ли място за детето ми в детските градини и…</description>
-    </item>
-    <item>
-      <title>Авария по тока: кв. КРЕМИКОВЦИ</title>
-      <link>https://ermzapad.bg/bg/za-klienta/prekusvania/#SOF33%7C03.11.2026%2001%3A07%7C%D0%BA%D0%B2.%20%D0%9A%D0%A0%D0%95%D0%9C%D0%98%D0%9A%D0%9E%D0%92%D0%A6%D0%98</link>
-      <guid isPermaLink="false">07070567b834</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Ремонти</category>
-      <description>Тип: аварийно прекъсване
-Населено място: кв. КРЕМИКОВЦИ
-Начало: 03.11.2026 01:07
-Очаквано възстановяване: 03.11.2026 03:00</description>
     </item>
   </channel>
 </rss>
