@@ -36,7 +36,7 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 ### Район Оборище
 
 - Home: https://kvartalami.com/
-- Recent headlines (30 items in the last 30 days):
+- Recent headlines (28 items in the last 30 days):
 - Аварийно спиране: Зона на спиране-кв.Център Ул. Шипка от ул. Васил Априлов до ул. Проф. Асен Златаров.
 - Авария по тока: кв. ОРЛАНДОВЦИ
 - Авария: Част от Център
@@ -62,7 +62,7 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 ### Район Лозенец
 
 - Home: https://kvartalami.com/lozenets/
-- Recent headlines (71 items in the last 30 days):
+- Recent headlines (70 items in the last 30 days):
 - Авария: Част от Студентски Град
 - Авария: Част от Студентски Град
 - Авария: Част от Лозенец

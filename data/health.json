@@ -1,84 +1,84 @@
 {
   "sofiyska-voda@oborishte": {
-    "lastRunAt": "2026-12-04T18:32:46.105Z",
+    "lastRunAt": "2026-12-05T12:46:43.913Z",
     "lastFetched": 2,
-    "lastNonEmptyAt": "2026-12-04T18:32:46.105Z",
+    "lastNonEmptyAt": "2026-12-05T12:46:43.913Z",
     "lastSavedAt": "2026-12-04T08:47:41.016Z"
   },
   "toplofikacia@oborishte": {
-    "lastRunAt": "2026-12-04T18:32:46.105Z",
-    "lastFetched": 57,
-    "lastNonEmptyAt": "2026-12-04T18:32:46.105Z",
+    "lastRunAt": "2026-12-05T12:46:43.913Z",
+    "lastFetched": 59,
+    "lastNonEmptyAt": "2026-12-05T12:46:43.913Z",
     "lastSavedAt": "2026-11-29T12:46:58.974Z"
   },
   "sofia-municipality@oborishte": {
-    "lastRunAt": "2026-12-04T18:32:46.105Z",
+    "lastRunAt": "2026-12-05T12:46:43.913Z",
     "lastFetched": 12,
-    "lastNonEmptyAt": "2026-12-04T18:32:46.105Z",
+    "lastNonEmptyAt": "2026-12-05T12:46:43.913Z",
     "lastSavedAt": "2026-07-31T11:51:38.865Z"
   },
   "sofia-council@oborishte": {
-    "lastRunAt": "2026-12-04T18:32:46.105Z",
+    "lastRunAt": "2026-12-05T12:46:43.913Z",
     "lastFetched": 6,
-    "lastNonEmptyAt": "2026-12-04T18:32:46.105Z"
+    "lastNonEmptyAt": "2026-12-05T12:46:43.913Z"
   },
   "rayon-oborishte@oborishte": {
-    "lastRunAt": "2026-12-04T18:32:46.105Z",
+    "lastRunAt": "2026-12-05T12:46:43.913Z",
     "lastFetched": 0,
     "lastNonEmptyAt": "2026-11-27T13:18:54.360Z",
     "lastSavedAt": "2026-11-27T13:18:54.360Z"
   },
   "erm-zapad@oborishte": {
-    "lastRunAt": "2026-12-04T18:32:46.105Z",
+    "lastRunAt": "2026-12-05T12:46:43.913Z",
     "lastFetched": 0,
     "lastNonEmptyAt": "2026-12-01T06:16:49.149Z",
     "lastSavedAt": "2026-12-01T06:16:49.149Z"
   },
   "sofia-traffic@oborishte": {
-    "lastRunAt": "2026-12-04T18:32:46.105Z",
+    "lastRunAt": "2026-12-05T12:46:43.913Z",
     "lastFetched": 0,
     "lastNonEmptyAt": "2026-09-18T18:44:12.666Z",
     "lastSavedAt": "2026-09-16T19:12:08.009Z"
   },
   "sofiyska-voda@lozenets": {
-    "lastRunAt": "2026-12-04T18:32:46.105Z",
+    "lastRunAt": "2026-12-05T12:46:43.913Z",
     "lastFetched": 2,
-    "lastNonEmptyAt": "2026-12-04T18:32:46.105Z",
+    "lastNonEmptyAt": "2026-12-05T12:46:43.913Z",
     "lastSavedAt": "2026-12-03T12:08:55.655Z"
   },
   "toplofikacia@lozenets": {
-    "lastRunAt": "2026-12-04T18:32:46.105Z",
-    "lastFetched": 57,
-    "lastNonEmptyAt": "2026-12-04T18:32:46.105Z",
+    "lastRunAt": "2026-12-05T12:46:43.913Z",
+    "lastFetched": 59,
+    "lastNonEmptyAt": "2026-12-05T12:46:43.913Z",
     "lastSavedAt": "2026-12-04T18:32:46.105Z"
   },
   "erm-zapad@lozenets": {
-    "lastRunAt": "2026-12-04T18:32:46.105Z",
+    "lastRunAt": "2026-12-05T12:46:43.913Z",
     "lastFetched": 0,
     "lastNonEmptyAt": "2026-12-01T06:16:49.149Z",
     "lastSavedAt": "2026-11-29T22:21:33.333Z"
   },
   "sofia-traffic@lozenets": {
-    "lastRunAt": "2026-12-04T18:32:46.105Z",
+    "lastRunAt": "2026-12-05T12:46:43.913Z",
     "lastFetched": 0,
     "lastNonEmptyAt": "2026-09-18T18:44:12.666Z",
     "lastSavedAt": "2026-09-14T16:02:59.365Z"
   },
   "sofia-municipality@lozenets": {
-    "lastRunAt": "2026-12-04T18:32:46.105Z",
+    "lastRunAt": "2026-12-05T12:46:43.913Z",
     "lastFetched": 12,
-    "lastNonEmptyAt": "2026-12-04T18:32:46.105Z",
+    "lastNonEmptyAt": "2026-12-05T12:46:43.913Z",
     "lastSavedAt": "2026-11-06T21:09:23.635Z"
   },
   "sofia-council@lozenets": {
-    "lastRunAt": "2026-12-04T18:32:46.105Z",
+    "lastRunAt": "2026-12-05T12:46:43.913Z",
     "lastFetched": 6,
-    "lastNonEmptyAt": "2026-12-04T18:32:46.105Z"
+    "lastNonEmptyAt": "2026-12-05T12:46:43.913Z"
   },
   "rayon-lozenets@lozenets": {
-    "lastRunAt": "2026-12-04T18:32:46.105Z",
+    "lastRunAt": "2026-12-05T12:46:43.913Z",
     "lastFetched": 20,
-    "lastNonEmptyAt": "2026-12-04T18:32:46.105Z",
+    "lastNonEmptyAt": "2026-12-05T12:46:43.913Z",
     "lastSavedAt": "2026-12-01T06:16:49.149Z"
   }
 }
