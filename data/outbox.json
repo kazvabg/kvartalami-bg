@@ -2178,5 +2178,25 @@
     "id": "24379d3ca64f",
     "district": "lozenets",
     "addedAt": "2026-12-04T18:32:46.105Z"
+  },
+  {
+    "id": "f28b7d8a50e0",
+    "district": "oborishte",
+    "addedAt": "2026-12-07T14:26:38.092Z"
+  },
+  {
+    "id": "24b090d97f20",
+    "district": "lozenets",
+    "addedAt": "2026-12-07T14:26:38.092Z"
+  },
+  {
+    "id": "7662fdb385f7",
+    "district": "lozenets",
+    "addedAt": "2026-12-07T14:26:38.092Z"
+  },
+  {
+    "id": "27ec0baa5bc5",
+    "district": "lozenets",
+    "addedAt": "2026-12-07T14:26:38.092Z"
   }
 ]
