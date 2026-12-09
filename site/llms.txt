@@ -62,7 +62,8 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 ### Район Лозенец
 
 - Home: https://kvartalami.com/lozenets/
-- Recent headlines (66 items in the last 30 days):
+- Recent headlines (67 items in the last 30 days):
+- Авария: Част от Лозенец
 - Авария: Част от Лозенец
 - Авария: Част от Лозенец
 - Обява за длъжността старши инспектор в районен инспекторат „Лозенец“
@@ -72,8 +73,8 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 - Авария: Част от Студентски Град
 - Авария: Част от Студентски Град
 - Авария: Част от Лозенец
-- Аварийно спиране: Зона на спиране: ж. к. Лозенец - ул. Николай,  Лилиев  от ул. Бреза до ул. Вежен
 - Recent archive:
+- https://kvartalami.com/lozenets/archive/2026-12-09.html
 - https://kvartalami.com/lozenets/archive/2026-12-08.html
 - https://kvartalami.com/lozenets/archive/2026-12-07.html
 - https://kvartalami.com/lozenets/archive/2026-12-04.html
@@ -83,7 +84,6 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 - https://kvartalami.com/lozenets/archive/2026-11-29.html
 - https://kvartalami.com/lozenets/archive/2026-11-28.html
 - https://kvartalami.com/lozenets/archive/2026-11-27.html
-- https://kvartalami.com/lozenets/archive/2026-11-26.html
 
 ## Sitemap
 
