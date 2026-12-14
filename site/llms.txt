@@ -62,7 +62,8 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 ### Район Лозенец
 
 - Home: https://kvartalami.com/lozenets/
-- Recent headlines (58 items in the last 30 days):
+- Recent headlines (49 items in the last 30 days):
+- Авария по тока: жк.НАДЕЖДА - VI ЧАСТ
 - Авария: Част от Лозенец
 - Авария: Част от Студентски Град
 - Авария: Част от Лозенец
@@ -72,8 +73,8 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 - Авария: Част от Лозенец
 - Авария: Част от Студентски Град
 - Авария: Част от Лозенец
-- Авария: Част от Студентски Град
 - Recent archive:
+- https://kvartalami.com/lozenets/archive/2026-12-14.html
 - https://kvartalami.com/lozenets/archive/2026-12-10.html
 - https://kvartalami.com/lozenets/archive/2026-12-09.html
 - https://kvartalami.com/lozenets/archive/2026-12-08.html
@@ -83,7 +84,6 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 - https://kvartalami.com/lozenets/archive/2026-12-02.html
 - https://kvartalami.com/lozenets/archive/2026-11-30.html
 - https://kvartalami.com/lozenets/archive/2026-11-29.html
-- https://kvartalami.com/lozenets/archive/2026-11-28.html
 
 ## Sitemap
 

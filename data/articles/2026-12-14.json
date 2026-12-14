@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Авария по тока: жк.НАДЕЖДА - VI ЧАСТ",
+    "url": "https://ermzapad.bg/bg/za-klienta/prekusvania/#SOF22%7C14.12.2026%2019%3A40%7C%D0%B6%D0%BA.%D0%9D%D0%90%D0%94%D0%95%D0%96%D0%94%D0%90%20-%20VI%20%D0%A7%D0%90%D0%A1%D0%A2",
+    "content": "Тип: аварийно прекъсване\nНаселено място: жк.НАДЕЖДА - VI ЧАСТ\nНачало: 14.12.2026 19:40\nОчаквано възстановяване: 14.12.2026 22:45",
+    "category": "repairs",
+    "date": "2026-12-14",
+    "source": "erm-zapad",
+    "districts": [
+      "lozenets"
+    ],
+    "id": "e1c850675d77",
+    "district": "lozenets",
+    "sourceName": "ЕРМ Запад",
+    "fetchedAt": "2026-12-14T20:12:16.131Z"
+  }
+]
