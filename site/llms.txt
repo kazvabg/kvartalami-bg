@@ -37,6 +37,7 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 
 - Home: https://kvartalami.com/
 - Recent headlines (21 items in the last 30 days):
+- Авария по тока: жк.СУХАТА РЕКА
 - Авария: Част от Център
 - Аварийно спиране: Зона на спиране-кв.Център Ул. Шипка от ул. Васил Априлов до ул. Проф. Асен Златаров.
 - Авария по тока: кв. ОРЛАНДОВЦИ
@@ -46,8 +47,8 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 - Авария: Част от Оборище
 - Крайно класиране по волейбол – Ученически игри 2026/2027
 - Девето издание на Международния клавирен конкурс „Андрей Стоянов“
-- Авария по тока: кв. ОРЛАНДОВЦИ
 - Recent archive:
+- https://kvartalami.com/archive/2026-12-16.html
 - https://kvartalami.com/archive/2026-12-07.html
 - https://kvartalami.com/archive/2026-12-04.html
 - https://kvartalami.com/archive/2026-12-01.html
@@ -57,12 +58,13 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 - https://kvartalami.com/archive/2026-11-23.html
 - https://kvartalami.com/archive/2026-11-21.html
 - https://kvartalami.com/archive/2026-11-19.html
-- https://kvartalami.com/archive/2026-11-18.html
 
 ### Район Лозенец
 
 - Home: https://kvartalami.com/lozenets/
-- Recent headlines (47 items in the last 30 days):
+- Recent headlines (41 items in the last 30 days):
+- Планирано спиране: Зона за спиране: НПЗ Дианабад -  ул. Лъчезар Станчев от №13 до бул. Драган Цанков
+- Аварийно спиране: зона за  спиране-  ж.к.  Дианабад - сградата на бул.Симеоновско шосе 9 и бензиностанция Лук Ойл
 - Авария по тока: жк.НАДЕЖДА - VI ЧАСТ
 - Авария: Част от Лозенец
 - Авария: Част от Студентски Град
@@ -71,9 +73,8 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 - Авария: Част от Лозенец
 - Обява за длъжността старши инспектор в районен инспекторат „Лозенец“
 - Авария: Част от Лозенец
-- Авария: Част от Студентски Град
-- Авария: Част от Лозенец
 - Recent archive:
+- https://kvartalami.com/lozenets/archive/2026-12-16.html
 - https://kvartalami.com/lozenets/archive/2026-12-14.html
 - https://kvartalami.com/lozenets/archive/2026-12-10.html
 - https://kvartalami.com/lozenets/archive/2026-12-09.html
@@ -83,7 +84,6 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 - https://kvartalami.com/lozenets/archive/2026-12-03.html
 - https://kvartalami.com/lozenets/archive/2026-12-02.html
 - https://kvartalami.com/lozenets/archive/2026-11-30.html
-- https://kvartalami.com/lozenets/archive/2026-11-29.html
 
 ## Sitemap
 
