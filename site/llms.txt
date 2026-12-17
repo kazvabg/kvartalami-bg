@@ -36,7 +36,9 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 ### Район Оборище
 
 - Home: https://kvartalami.com/
-- Recent headlines (21 items in the last 30 days):
+- Recent headlines (20 items in the last 30 days):
+- Авария: Част от Оборище
+- Авария: Част от Оборище
 - Авария по тока: жк.СУХАТА РЕКА
 - Авария: Част от Център
 - Аварийно спиране: Зона на спиране-кв.Център Ул. Шипка от ул. Васил Априлов до ул. Проф. Асен Златаров.
@@ -45,9 +47,8 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 - Предстоящи временни затваряния ул. „Русалка“ и ул. „Кешан“
 - Учениците от район „Оборище“ събраха 2 337 килограма отпадъци от опаковки за рециклиране
 - Авария: Част от Оборище
-- Крайно класиране по волейбол – Ученически игри 2026/2027
-- Девето издание на Международния клавирен конкурс „Андрей Стоянов“
 - Recent archive:
+- https://kvartalami.com/archive/2026-12-17.html
 - https://kvartalami.com/archive/2026-12-16.html
 - https://kvartalami.com/archive/2026-12-07.html
 - https://kvartalami.com/archive/2026-12-04.html
@@ -57,12 +58,12 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 - https://kvartalami.com/archive/2026-11-24.html
 - https://kvartalami.com/archive/2026-11-23.html
 - https://kvartalami.com/archive/2026-11-21.html
-- https://kvartalami.com/archive/2026-11-19.html
 
 ### Район Лозенец
 
 - Home: https://kvartalami.com/lozenets/
-- Recent headlines (41 items in the last 30 days):
+- Recent headlines (42 items in the last 30 days):
+- Авария: Част от Лозенец
 - Планирано спиране: Зона за спиране: НПЗ Дианабад -  ул. Лъчезар Станчев от №13 до бул. Драган Цанков
 - Аварийно спиране: зона за  спиране-  ж.к.  Дианабад - сградата на бул.Симеоновско шосе 9 и бензиностанция Лук Ойл
 - Авария по тока: жк.НАДЕЖДА - VI ЧАСТ
@@ -72,8 +73,8 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 - Авария: Част от Лозенец
 - Авария: Част от Лозенец
 - Обява за длъжността старши инспектор в районен инспекторат „Лозенец“
-- Авария: Част от Лозенец
 - Recent archive:
+- https://kvartalami.com/lozenets/archive/2026-12-17.html
 - https://kvartalami.com/lozenets/archive/2026-12-16.html
 - https://kvartalami.com/lozenets/archive/2026-12-14.html
 - https://kvartalami.com/lozenets/archive/2026-12-10.html
@@ -83,7 +84,6 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 - https://kvartalami.com/lozenets/archive/2026-12-04.html
 - https://kvartalami.com/lozenets/archive/2026-12-03.html
 - https://kvartalami.com/lozenets/archive/2026-12-02.html
-- https://kvartalami.com/lozenets/archive/2026-11-30.html
 
 ## Sitemap
 
