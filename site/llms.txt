@@ -36,7 +36,8 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 ### Район Оборище
 
 - Home: https://kvartalami.com/
-- Recent headlines (16 items in the last 30 days):
+- Recent headlines (17 items in the last 30 days):
+- Аварийно спиране: Зона на спиране: кв. Център - Ул. Бели Искър от бул. Васил Левски до ул. Христо Ковачев
 - Авария: Част от Оборище
 - Планово прекъсване на тока: жк.ТОЛСТОЙ
 - Авария: Част от Оборище
@@ -46,8 +47,8 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 - Аварийно спиране: Зона на спиране-кв.Център Ул. Шипка от ул. Васил Априлов до ул. Проф. Асен Златаров.
 - Авария по тока: кв. ОРЛАНДОВЦИ
 - Авария: Част от Център
-- Предстоящи временни затваряния ул. „Русалка“ и ул. „Кешан“
 - Recent archive:
+- https://kvartalami.com/archive/2026-12-19.html
 - https://kvartalami.com/archive/2026-12-18.html
 - https://kvartalami.com/archive/2026-12-17.html
 - https://kvartalami.com/archive/2026-12-16.html
@@ -57,7 +58,6 @@ All content is in Bulgarian (bg-BG). Source names retain their original Bulgaria
 - https://kvartalami.com/archive/2026-11-29.html
 - https://kvartalami.com/archive/2026-11-27.html
 - https://kvartalami.com/archive/2026-11-24.html
-- https://kvartalami.com/archive/2026-11-23.html
 
 ### Район Лозенец
 
